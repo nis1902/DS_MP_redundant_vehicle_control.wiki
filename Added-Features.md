@@ -18,7 +18,7 @@ Here the basic cycles of the controller can be seen. This matrix cycle is the mo
 
 ## Dynamic Scheduler
 - Adaptation of 4th board (functionality did not change), Transmitting Own Vote x4)
-This is more of a property of the syste
+This is not a system of the controller but more a property of the matrix cycle. Based on the roles the scheduler decides at run time which task is to be executed next. This decision can also be influenced based on the occurrence of a significant event.
 
 ## Basic Cycle 0
 Functions located in bc 0, which functions are added, adapted certain time windows from Diego
