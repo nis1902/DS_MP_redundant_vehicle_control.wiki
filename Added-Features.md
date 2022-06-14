@@ -61,7 +61,9 @@ In the basic cycle the receiving, calculating and sending the values happen. The
 
 ### Receiving, calculating and Sending
 
+
 ### Error log in Value Voter
+The value voter is only enabled for the value voter role and this is also the place DIEGO created the error log to be sent into the can bus.
 
 
 
