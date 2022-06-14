@@ -30,15 +30,17 @@ Main contents of basic cycle 0:
 In basic cycle 0 the main TMR functions are implemented which are own decision vote and new master. In new master the decision voter and membership are located. 
 
 ### Own Decision Vote
+The own decision vote was expanded upon to fit the fourth board. The original functionality was kept.
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Own%20Decision%20Vote.png
 " align="left" ></a>
 
-
 ### Sending Own Vote
+When the own decision votes are calculated they need to be sent into the can bus, this also needed to happen for the 4th board. Therefore the system below was replicated.
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Sending%20Own%20Vote.png
 " align="left" ></a>
 
 ### New Master
+
 
 ## Basic Cycle 1
 - Mention which time window systems were taken from Diego
