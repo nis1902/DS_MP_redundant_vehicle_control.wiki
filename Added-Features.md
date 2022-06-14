@@ -38,12 +38,19 @@ The own decision vote was expanded upon to fit the fourth board. The original fu
 
 ### Sending Own Vote
 When the own decision votes are calculated they need to be sent into the can bus, this also needed to happen for the 4th board. Therefore the system below was replicated.
-<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Sending%20Own%20Vote.png
-" align="left" ></a>
+![Sending Own Vote](https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Sending%20Own%20Vote.png)
 
 ### New Master
-First a diagram is given which describes the decision tree the dynamic scheduler goes trough to decide if decision voter needs to be executed or the membership.
-<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Choises%20Dynamic%20Scheduler.drawio.svg" align="left" ></a>
+First a diagram is given which describes the decision tree the dynamic scheduler goes trough to decide if decision voter needs to be executed or the membership. Note that there is a second decision which is currently not implemented in the system. It distinguishes between a temporal and transient fault (severity of the fault). Currently only transients faults are considered. It is advised to add this functionality in the future.
+![Dynamic Scheduler](https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Choises%20Dynamic%20Scheduler.drawio.svg)
+
+***
+#### Decision Voter
+
+
+#### Membership
+
+Text
 
 ## Basic Cycle 1
 - Mention which time window systems were taken from Diego
