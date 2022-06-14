@@ -41,7 +41,7 @@ When the own decision votes are calculated they need to be sent into the can bus
 ![Sending Own Vote](https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Sending%20Own%20Vote.png)
 
 ### New Master
-First a diagram is given which describes the decision tree the dynamic scheduler goes trough to decide if decision voter needs to be executed or the membership. Note that there is a second decision which is currently not implemented in the system. It distinguishes between a temporal and transient fault (severity of the fault). Currently only transients faults are considered. It is advised to add this functionality in the future.
+First a diagram is given which describes the decision tree the dynamic scheduler goes trough to decide if decision voter needs to be executed or the membership. Note that there is a second decision which is currently not implemented in the system. It distinguishes between a temporal and transitory fault (severity of the fault). Currently only transients faults are considered. It is advised to add this functionality in the future.
 ![Dynamic Scheduler](https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Choises%20Dynamic%20Scheduler.drawio.svg)
 
 ***
@@ -49,8 +49,8 @@ First a diagram is given which describes the decision tree the dynamic scheduler
 
 
 #### Membership
-The membership is a newly developed function and handles the role assignment when a fault has occurred. It considers the following scenarios, master failure, value voter failure and slave failure. Backup failure is not considered as this role does not play an active role in the matrix cycle, because it does not calculate and send any values.
-Text
+The membership is a newly developed function and handles the role assignment when a fault has occurred. It considers the following scenarios, master failure, value voter failure and slave failure. Backup failure is not considered as this role does not play an active role in the matrix cycle, because it does not calculate and send any values. When transitory faults are considered a backup failure should also be considered. This is because the system would go in the critical state in that case.
+
 
 ## Basic Cycle 1
 - Mention which time window systems were taken from Diego
