@@ -57,6 +57,7 @@ In the diagram below the earlier discussed scenarios are drawn in a flowchart ma
 
 
 ## Basic Cycle 1
+In the basic cycle the receiving, calculating and sending the values happen. The value voter is also located in this basic cycle. Most of the recieving, calculating and sending time windows were taken from [Software Documentation](https://github.com/pineapplezex/HANCoder_TTA/blob/main/TTA_software/documentation/software_documentation.pdf)
 - Mention which time window systems were taken from Diego
 - TMR: error log was changed
 
