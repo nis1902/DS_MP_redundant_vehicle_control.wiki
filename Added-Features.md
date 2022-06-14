@@ -49,7 +49,7 @@ First a diagram is given which describes the decision tree the dynamic scheduler
 
 
 #### Membership
-
+The membership is a newly developed function and handles the role assignment when a fault has occurred. It considers the following scenarios, master failure, value voter failure and slave failure. Backup failure is not considered as this role does not play an active role in the matrix cycle, because it does not calculate and send any values.
 Text
 
 ## Basic Cycle 1
