@@ -4,8 +4,9 @@ DS_MP_redundant_vehicle_control is a .... [function description]. This project i
 
 # Goal
 
-# Introduction
-Give an brief introduction what was used as an template.
+# Introduction 
+This document provides the brief overview about the work carried out for developing redundant vehicle control with MATLAB Simulink and HANtune. The system is designed to have high availability. This is achieved by adding and extra board, which acts as the backup board. System has three sections input, controller and output. The controller has TMR boards, if there is any fault in this section, the fourth board takes over and keeps the functionality of the system going. Also, the system is made fault tolerant by continuously monitoring the possible error that could occur in TMR.
+
 
 # Definition of Roles
 For the revised TMR 4 roles are defined, master, value voter, slave and backup. In the figure down below an overview is given of each feature that is allocated per role.
