@@ -1,18 +1,20 @@
 Talk about the added functions here
 
 
-# Initialization
-<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Initialization.png" align="right"  width="480" ></a>
+# Initialization]
+
+<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Initialization.png" align="left" ></a>
 
 
 
 
 # Matrix Cycle Overview
 Present 3 cycles and go to controller m cycle
-<a href="url"><img src="
-https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Overview%20Matrix%20Cycles.png" align="left" width="480" ></a>
 
-<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Overview%20Basic%20Cycles.png" align="left" width="480" ></a>
+<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Overview%20Matrix%20Cycles.png" align="left" ></a>
+
+
+<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Overview%20Basic%20Cycles.png" align="left" ></a>
 
 
 ## Dynamic Scheduler
