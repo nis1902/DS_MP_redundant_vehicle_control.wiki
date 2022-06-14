@@ -2,7 +2,7 @@ Talk about the added functions here
 
 
 # Initialization]
-The initialization is mainly kept the same as the template. Only the fourth board was added,the rest of the functionality was kept the same. The initialization assigns one master and the other boards as slaves. Only after the first matrix cycle the other other roles are assigned by the decision voter, or the membership if an fault is detected. More about these functions in .... REFERENCE
+The initialization is mainly kept the same as the template. Only the fourth board was added, the rest of the functionality was kept the same. The initialization assigns one master and the other boards as slaves. Only after the first matrix cycle the other other roles are assigned by the decision voter, or the membership if an fault is detected. More about these functions in .... REFERENCE
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Initialization.png" align="left" ></a>
 
 # Matrix Cycle Overview
@@ -18,7 +18,7 @@ Here the basic cycles of the controller can be seen. This matrix cycle is the mo
 
 ## Dynamic Scheduler
 - Adaptation of 4th board (functionality did not change), Transmitting Own Vote x4)
-
+This is more of a property of the syste
 
 ## Basic Cycle 0
 Functions located in bc 0, which functions are added, adapted certain time windows from Diego
@@ -29,6 +29,5 @@ Main contents of basic cycle 0:
 ## Basic Cycle 1
 - Mention which time window systems were taken from Diego
 - TMR: error log was changed
-
 
 
