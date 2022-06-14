@@ -4,6 +4,9 @@ DS_MP_redundant_vehicle_control is a .... [function description]. This project i
 
 # Goal
 
+# Introduction
+Give an brief introduction what was used as an template.
+
 # Definition of Roles
 For the revised TMR 4 roles are defined, master, value voter, slave and backup. In the figure down below an overview is given of each feature that is allocated per role.
 ![Functions of Each Role](https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Overview%20Functions%20per%20Role.png)
