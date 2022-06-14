@@ -30,8 +30,13 @@ Main contents of basic cycle 0:
 In basic cycle 0 the main TMR functions are implemented which are own decision vote and new master. In new master the decision voter and membership are located. 
 
 ### Own Decision Vote
+<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Own%20Decision%20Vote.png
+" align="left" ></a>
+
 
 ### Sending Own Vote
+<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Sending%20Own%20Vote.png
+" align="left" ></a>
 
 ### New Master
 
