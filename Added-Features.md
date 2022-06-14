@@ -51,7 +51,7 @@ First a diagram is given which describes the decision tree the dynamic scheduler
 #### Membership
 The membership is a newly developed function and handles the role assignment when a fault has occurred. It considers the following scenarios, master failure, value voter failure and slave failure. Backup failure is not considered as this role does not play an active role in the matrix cycle, because it does not calculate and send any values. When transitory faults are considered a backup failure should also be considered. This is because the system would go in the critical state in that case.
 
-In the diagram below the earlier discussed scenarios are drawn in a flowchart manner. In each scenario a certain role fails and the membership is supposed to switch the roles based on the current assignment. 
+In the diagram below the earlier discussed scenarios are drawn in a flowchart manner. In each scenario a certain role fails and the membership is supposed to switch the roles based on the current assignment. The failed role becomes by standard the backup and the slave picks up the role that has to be replaced. Whilst the backup becomes the slave.
 ![Scenarios TMR](https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Scenario%20TMR%20CS%20MP.png)
 
 
