@@ -17,14 +17,23 @@ Here the basic cycles of the controller can be seen. This matrix cycle is the mo
 
 
 ## Dynamic Scheduler
+This is not a system of the controller but more a property of the matrix cycle. Based on the roles the scheduler decides at run time which task is to be executed next. This decision can also be influenced based on the occurrence of a significant event. One of the most important instructions the scheduler gives are for the backup role. For this role a lot of functions are left out. Refer to ... (FUNCTION OVERVIEW).
+
 - Adaptation of 4th board (functionality did not change), Transmitting Own Vote x4)
-This is not a system of the controller but more a property of the matrix cycle. Based on the roles the scheduler decides at run time which task is to be executed next. This decision can also be influenced based on the occurrence of a significant event.
 
 ## Basic Cycle 0
 Functions located in bc 0, which functions are added, adapted certain time windows from Diego
 Main contents of basic cycle 0:
 - Own Decision Vote
 - New Master
+
+In basic cycle 0 the main TMR functions are implemented which are own decision vote and new master. In new master the decision voter and membership are located. 
+
+### Own Decision Vote
+
+### Sending Own Vote
+
+### New Master
 
 ## Basic Cycle 1
 - Mention which time window systems were taken from Diego
