@@ -15,3 +15,6 @@ For the revised TMR 4 roles are defined, master, value voter, slave and backup. 
 ![Controller_Matrix_cycle](https://user-images.githubusercontent.com/104035797/173635061-8a187762-93fd-45cc-9bad-84629b83859c.svg)
 
 
+![Controller_Matrix_cycle](https://user-images.githubusercontent.com/104035797/173635307-7415c95d-704d-4bf1-9705-cda8f5b9d22b.png)
+
+
