@@ -18,7 +18,7 @@ Here the basic cycles of the controller can be seen. This matrix cycle is the mo
 
 ## Dynamic Scheduler
 This is not a system of the controller but more a property of the matrix cycle. Based on the roles the scheduler decides at run time which task is to be executed next. This decision can also be influenced based on the occurrence of a significant event. One of the most important instructions the scheduler gives are for the backup role. For this role a lot of functions are left out. Refer to ... (FUNCTION OVERVIEW).
-<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Choises%20Dynamic%20Scheduler.drawio.svg" align="left" ></a>
+
 
 
 - Adaptation of 4th board (functionality did not change), Transmitting Own Vote x4)
@@ -42,7 +42,7 @@ When the own decision votes are calculated they need to be sent into the can bus
 " align="left" ></a>
 
 ### New Master
-
+<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Choises%20Dynamic%20Scheduler.drawio.svg" align="left" ></a>
 
 ## Basic Cycle 1
 - Mention which time window systems were taken from Diego
