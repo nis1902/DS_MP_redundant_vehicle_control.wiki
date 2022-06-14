@@ -22,8 +22,3 @@ Main contents of basic cycle 0:
 - TMR: error log was changed
 
 
-# Expanded Decision Voter
-
-# Membership
-
-# Switching Logic Role Assignment
