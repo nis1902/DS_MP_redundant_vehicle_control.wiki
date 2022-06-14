@@ -1,7 +1,10 @@
 Talk about the added functions here
 
+# Dynamic Scheduler
+- Adaptation of 4th board (functionality did not change), Transmitting Own Vote x4)
 
 # Initialization
+
 
 # Matrix Cycle Overview
 Present 3 cycles and go to controller m cycle
@@ -10,15 +13,12 @@ Present 3 cycles and go to controller m cycle
 Functions located in bc 0, which functions are added, adapted certain time windows from Diego
 Main contents of basic cycle 0:
 - Own Decision Vote
-- Adaptation of 4th board (functionality did not change), Transmitting Own Vote x4)
 - New Master
 
 ## Basic Cycle 1
 - Mention which time window systems were taken from Diego
 - TMR: error log was changed
 
-
-# Dynamic Scheduler
 
 # Expanded Decision Voter
 
