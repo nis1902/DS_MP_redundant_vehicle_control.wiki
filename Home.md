@@ -12,9 +12,17 @@ This document provides the brief overview about the work carried out for develop
 
 
 # Definition of Roles
-For the revised TMR 4 roles are defined, master, value voter, slave and backup. In the figure down below an overview is given of each feature that is allocated per role.
-Master:
-The master controls one or more other devices or process and serves as the communication hub. Master is selected by the systems which are acting in the role of slave.  
+For the revised TMR four roles are defined, such as master membership, value voter, slave and backup. Figure below depicts an overview of each role and their characteristics.
 
-<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Overview%20Functions%20per%20Role.png" align="left" width="500" ></a>
+The master membership is in charge of global time and each of the boards will sync with it. Other than that it monitors the state the controller boards and above all, enables the role assignment for the boards (in case some of the boards are faulty or not).
+
+The value voter, on the other hand, verifies the correctness of the controller values from all the TMR boards and returns the results to the error handler.
+
+The slave board monitors the state of the other boards and can become a master membership if the current one is in faulty state.
+
+The last role represents the back-up role. The board with this role is in sync with global time and runs in a background. This board can become a TMR board in case of the boards fails. 
+
+<!-- <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Board_roles.svg" align="left" width="500" ></a>  -->
+
+![Board_roles](https://user-images.githubusercontent.com/104035797/173669696-8faf2da9-70be-4eb9-9c88-ff45989ffcf0.svg)
 
