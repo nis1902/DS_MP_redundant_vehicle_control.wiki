@@ -2,11 +2,12 @@ Talk about the added functions here
 
 
 # Initialization
-
+https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Initialization.png
 
 # Matrix Cycle Overview
 Present 3 cycles and go to controller m cycle
-
+https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Overview%20Matrix%20Cycles.png
+https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Overview%20Basic%20Cycles.png
 
 ## Dynamic Scheduler
 - Adaptation of 4th board (functionality did not change), Transmitting Own Vote x4)
