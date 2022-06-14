@@ -1,7 +1,7 @@
 Talk about the added functions here
 
 
-# Initialization]
+# Initialization
 The initialization is mainly kept the same as the template. Only the fourth board was added, the rest of the functionality was kept the same. The initialization assigns one master and the other boards as slaves. Only after the first matrix cycle the other other roles are assigned by the decision voter, or the membership if an fault is detected. More about these functions in .... REFERENCE
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Initialization.png" align="left" ></a>
 
@@ -42,6 +42,7 @@ When the own decision votes are calculated they need to be sent into the can bus
 " align="left" ></a>
 
 ### New Master
+First a diagram is given which describes the decision tree the dynamic scheduler goes trough to decide if decision voter needs to be executed or the membership.
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Choises%20Dynamic%20Scheduler.drawio.svg" align="left" ></a>
 
 ## Basic Cycle 1
