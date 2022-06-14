@@ -9,4 +9,5 @@ Give an brief introduction what was used as an template.
 
 # Definition of Roles
 For the revised TMR 4 roles are defined, master, value voter, slave and backup. In the figure down below an overview is given of each feature that is allocated per role.
+
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Overview%20Functions%20per%20Role.png" align="left" width="500" ></a>
