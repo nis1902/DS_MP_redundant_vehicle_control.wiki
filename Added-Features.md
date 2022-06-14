@@ -41,7 +41,7 @@ When the own decision votes are calculated they need to be sent into the can bus
 ![Sending Own Vote](https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Sending%20Own%20Vote.png)
 
 ### New Master
-First a diagram is given which describes the decision tree the dynamic scheduler goes trough to decide if decision voter needs to be executed or the membership. Note that there is a second decision which is currently not implemented in the system. It distinguishes between a temporal and transitory fault (severity of the fault). Currently only transients faults are considered. It is advised to add this functionality in the future.
+First a diagram is given which describes the decision tree the dynamic scheduler goes trough to decide if decision voter needs to be executed or the membership. Note that there is a second decision which is currently not implemented in the system. It distinguishes between a temporal and transitory fault (severity of the fault). Currently only transients faults are considered. It is advised to add this functionality in the future. A transitory fault would put the system in a critical state because a board would have permanently failed. This can only be fixed when physical action is undertaken, such as replacing the failed board, restoring the can channel or restarting the system.
 ![Dynamic Scheduler](https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Choises%20Dynamic%20Scheduler.drawio.svg)
 
 ***
