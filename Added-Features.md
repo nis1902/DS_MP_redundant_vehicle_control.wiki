@@ -12,7 +12,7 @@ The controller contains 3 different matrix cycles, controller, input generator a
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Overview%20Matrix%20Cycles.png" align="left" ></a>
 
 
-Here the basic cycles of the controller can be seen. This matrix cycle is the most important of all because it contains the TMR functionality, which is the goal of the project.
+Here the basic cycles of the controller can be seen. This matrix cycle is the most important of all because it contains the TMR functionality, which is the goal of the project. In REFERENCE these basic cycles are discussed further.
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Overview%20Basic%20Cycles.png" align="left" ></a>
 
 
