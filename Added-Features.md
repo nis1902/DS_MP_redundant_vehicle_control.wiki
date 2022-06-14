@@ -2,7 +2,7 @@ Talk about the added functions here
 
 
 # Initialization
-<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Initialization.png" align="left"  width="480" ></a>
+<a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Initialization.png" align="right"  width="480" ></a>
 
 
 
