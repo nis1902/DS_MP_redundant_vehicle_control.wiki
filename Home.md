@@ -13,6 +13,8 @@ This document provides the brief overview about the work carried out for develop
 
 # Definition of Roles
 For the revised TMR 4 roles are defined, master, value voter, slave and backup. In the figure down below an overview is given of each feature that is allocated per role.
+Master:
+The master controls one or more other devices or process and serves as the communication hub. Master is selected by the systems which are acting in the role of slave.  
 
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Overview%20Functions%20per%20Role.png" align="left" width="500" ></a>
 
