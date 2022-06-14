@@ -2,15 +2,11 @@ Talk about the added functions here
 
 
 # Initialization]
-The initialization is mainly kept the same as the template. Only the fourth board was added,the rest of the functionality was kept the same. The initialization assigns one master and the other boards as slaves. Only after the first matrix cycle the other other roles are assigned by the decision voter.
+The initialization is mainly kept the same as the template. Only the fourth board was added,the rest of the functionality was kept the same. The initialization assigns one master and the other boards as slaves. Only after the first matrix cycle the other other roles are assigned by the decision voter, or the membership if an fault is detected. More about these functions in .... REFERENCE
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Initialization.png" align="left" ></a>
 
-
-
-
 # Matrix Cycle Overview
-Present 3 cycles and go to controller m cycle
-
+The controller contains 3 different matrix cycles, 
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Overview%20Matrix%20Cycles.png" align="left" ></a>
 
 
