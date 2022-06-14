@@ -6,8 +6,11 @@ The initialization is mainly kept the same as the template. Only the fourth boar
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Initialization.png" align="left" ></a>
 
 # Matrix Cycle Overview
-The controller contains 3 different matrix cycles, controller, input generator and vehicle emulator.
+The controller contains 3 different matrix cycles, controller, input generator and vehicle emulator. The input and vehicle generator were mainly taken from [HANCoder_TTA](https://github.com/pineapplezex/HANCoder_TTA) to generate a input values and an board to receive the calculated values. This was done because it was not the main focus of this project. Refer to [Software Documentation](https://github.com/pineapplezex/HANCoder_TTA/blob/main/TTA_software/documentation/software_documentation.pdf) for more detail about the input and vehicle emulator time windows.
+
+
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Overview%20Matrix%20Cycles.png" align="left" ></a>
+
 
 Here the basic cycles of the controller can be seen. This matrix cycle is the most important of all because it contains the TMR functionality, which is the goal of the project.
 <a href="url"><img src="https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Overview%20Basic%20Cycles.png" align="left" ></a>
@@ -15,6 +18,7 @@ Here the basic cycles of the controller can be seen. This matrix cycle is the mo
 
 ## Dynamic Scheduler
 - Adaptation of 4th board (functionality did not change), Transmitting Own Vote x4)
+
 
 ## Basic Cycle 0
 Functions located in bc 0, which functions are added, adapted certain time windows from Diego
@@ -25,5 +29,6 @@ Main contents of basic cycle 0:
 ## Basic Cycle 1
 - Mention which time window systems were taken from Diego
 - TMR: error log was changed
+
 
 
