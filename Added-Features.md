@@ -45,6 +45,9 @@ First a diagram is given which describes the decision tree the dynamic scheduler
 ![Dynamic Scheduler](https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Added%20Features/Choises%20Dynamic%20Scheduler.drawio.svg)
 
 ***
+#### Receiving Error Log
+
+
 #### Decision Voter
 
 
@@ -62,7 +65,7 @@ In the basic cycle the receiving, calculating and sending the values happen. The
 ### Receiving, calculating and Sending
 
 
-### Error log in Value Voter
+### Sending Error log in Value Voter
 The value voter is only enabled for the value voter role and this is also the place DIEGO created the error log to be sent into the can bus.
 
 
