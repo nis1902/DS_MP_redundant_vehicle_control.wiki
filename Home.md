@@ -1,16 +1,14 @@
 ![Logo](https://github.com/nis1902/DS_MP_redundant_vehicle_control/blob/master/Figures/Logo.png)
 
-DS_MP_redundant_vehicle_control is to control the front and back movement of two axel vehicle . This project is based on the HANCoder_TTA repository from @[pineapplezex]. The focus of this project was to improve and expand the TMR functions that already existed in the HANCoder_TTA. One of the biggest changes was to adding a fourth board in the TMR function and have it act as an backup board.
+# Introduction 
+This document provides the brief overview about the work carried out for developing redundant vehicle control with MATLAB Simulink and HANtune. This project is based on the HANCoder_TTA repository from @[pineapplezex]. The system is designed to have high availability. This is achieved by adding and extra board, which acts as the backup board. The focus of this project was to improve and expand the TMR functions that already existed in the HANCoder_TTA. Also, the system is made fault tolerant by continuously monitoring the possible error that could occur in TMR.
 
 # Goal
 * Implementing the system which has high availability.
 * Developing the effective Triple redundant module.
 * Detecting the fault or failure in the system.  
 
-# Introduction 
-This document provides the brief overview about the work carried out for developing redundant vehicle control with MATLAB Simulink and HANtune. The system is designed to have high availability. This is achieved by adding and extra board, which acts as the backup board. System has three sections input, controller and output. The controller has TMR boards, if there is any fault in this section, the fourth board takes over and keeps the functionality of the system going. Also, the system is made fault tolerant by continuously monitoring the possible error that could occur in TMR.
-
-
+ 
 # Definition of Roles
 For the revised TMR four roles are defined, such as master membership, value voter, slave and backup. Figure below depicts an overview of each role and their characteristics.
 
